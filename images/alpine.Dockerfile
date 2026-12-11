@@ -1,4 +1,4 @@
-FROM alpine:3.22
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # Native musl toolchain. CC/CXX make CMake pick the Alpine GCC 14.2 compilers;
 # TARGET_CXX satisfies the build script's musl guard and the link preflight.
